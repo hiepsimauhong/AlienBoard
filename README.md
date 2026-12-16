@@ -1,12 +1,22 @@
 # AlienBoard
 
-Bảng vẽ cho Windows của Alien Academy. Viết tay, nhập công thức LaTeX, chèn ảnh và tài liệu PDF trên cùng một bảng.
+Bảng vẽ cho Windows và macOS của Alien Academy. Viết tay, nhập công thức LaTeX, chèn ảnh và tài liệu PDF trên cùng một bảng.
 
 **[Tải AlienBoard cho Windows 10 và 11 (64 bit)](https://github.com/hiepsimauhong/AlienBoard/releases/latest/download/AlienBoard-Setup.exe)**
 
 [Xem các phiên bản và mã kiểm tra SHA-256](https://github.com/hiepsimauhong/AlienBoard/releases)
 
-## Cài đặt
+## macOS · Bản thử nghiệm ngoại tuyến
+
+**[Tải AlienBoard cho macOS (ZIP)](https://github.com/hiepsimauhong/AlienBoard/releases/download/v1.0.1/AlienBoard-macOS.zip)**
+
+1. Giải nén **AlienBoard-macOS.zip** và mở **AlienBoard.html** bằng Google Chrome trên Mac.
+2. Chọn thư mục lưu bảng hoặc lưu trong trình duyệt. Nếu dùng cách thứ hai, hãy xuất bản sao trước khi xóa dữ liệu trình duyệt hoặc chuyển tệp ứng dụng.
+3. Mở lại tệp HTML để sử dụng khi không có mạng.
+
+Đây là ứng dụng web ngoại tuyến. Bản này đã được thử trên Chrome cho Windows, chưa được kiểm tra trực tiếp trên macOS. Tính năng nhận diện hình của Windows Ink chưa được hỗ trợ.
+
+## Cài đặt trên Windows
 
 1. Tải tệp **AlienBoard-Setup.exe**. Các tệp ZIP và TAR do GitHub tạo chỉ chứa tài liệu của kho này.
 2. Mở bộ cài và chọn **Cài đặt**. Ứng dụng đã bao gồm môi trường chạy cần thiết.
@@ -22,6 +32,6 @@ Bộ cài chưa có chữ ký số. Nếu Windows hiển thị cảnh báo, hãy
 
 ## Dữ liệu cá nhân
 
-Các bảng được lưu trên máy trong `%LOCALAPPDATA%\AlienBoard\boards`. Dán đường dẫn này vào thanh địa chỉ của trình quản lý tệp để sao lưu. Gỡ ứng dụng vẫn giữ lại thư mục bảng.
+Trên Windows, các bảng được lưu trên máy trong `%LOCALAPPDATA%\AlienBoard\boards`. Dán đường dẫn này vào thanh địa chỉ của trình quản lý tệp để sao lưu. Gỡ ứng dụng vẫn giữ lại thư mục bảng.
 
 Kho này chỉ dùng để phân phối bộ cài và tài liệu. Khi báo lỗi, vui lòng che thông tin riêng tư trong ảnh chụp vì các báo cáo ở đây được công khai.
