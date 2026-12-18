@@ -8,7 +8,7 @@ Bảng vẽ cho Windows và macOS của Alien Academy. Viết tay, nhập công 
 
 ## macOS · Bản thử nghiệm ngoại tuyến
 
-**[Tải AlienBoard cho macOS (ZIP)](https://github.com/hiepsimauhong/AlienBoard/releases/download/v1.0.1/AlienBoard-macOS.zip)**
+**[Tải AlienBoard cho macOS (ZIP)](https://github.com/hiepsimauhong/AlienBoard/releases/latest/download/AlienBoard-macOS.zip)**
 
 1. Giải nén **AlienBoard-macOS.zip** và mở **AlienBoard.html** bằng Google Chrome trên Mac.
 2. Chọn thư mục lưu bảng hoặc lưu trong trình duyệt. Nếu dùng cách thứ hai, hãy xuất bản sao trước khi xóa dữ liệu trình duyệt hoặc chuyển tệp ứng dụng.
@@ -23,6 +23,12 @@ Bảng vẽ cho Windows và macOS của Alien Academy. Viết tay, nhập công 
 3. Chọn **Hoàn tất**. Lần sau, mở **AlienBoard** trên màn hình nền hoặc trong trình đơn Bắt đầu.
 
 Bộ cài chưa có chữ ký số. Nếu Windows hiển thị cảnh báo, hãy kiểm tra nguồn tải và đối chiếu SHA-256 với thông tin trên trang phát hành.
+
+## Cập nhật
+
+**Windows** · Từ bản 1.0.1, hãy tải và chạy bộ cài 1.0.2 một lần. Từ bản 1.0.2, AlienBoard tự kiểm tra khi mở và có kết nối mạng. Chọn **Cập nhật ngay** để ứng dụng lưu bảng, tải bộ cài, xác minh và mở lại. Bạn có thể chọn **Để sau** hoặc vào **Cài đặt → Kiểm tra cập nhật**. Hãy đóng các cửa sổ AlienBoard khác trước khi cập nhật. Không cần tải tệp AlienBoard-update.json.
+
+**macOS** · Hãy xuất bản sao lưu trước khi thay tệp HTML. Bản Mac cập nhật thủ công qua liên kết tải phía trên.
 
 ## Sử dụng
 
