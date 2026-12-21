@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Mở AlienBoard trên Windows hoặc tải về để viết, vẽ và ghi chú toán học ngay cả khi không có mạng.">
+<title>Mở AlienBoard · Alien Academy</title>
+<link rel="icon" href="./AlienBoard.ico">
+<style>
+@font-face{font-family:Manrope;src:url(./manrope.woff2) format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:Manrope;src:url(./manrope-vi.woff2) format('woff2');font-weight:400 700;font-display:swap;unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+*{box-sizing:border-box}body{--fg:#15243b;--muted:#495b74;--accent:#144eb9;--line:#8098b54a;--glass:#ffffffd9;--sky:#cceaff;--lav:#e3deff;--base:#f6f9fe;--grid:#396cc60c;margin:0;min-height:100svh;background:radial-gradient(ellipse at 4% 0,var(--sky),transparent 57%),radial-gradient(ellipse at 98% 100%,var(--lav),transparent 56%),var(--base);color:var(--fg);font:500 16px/1.55 Manrope,system-ui,sans-serif;display:flex;flex-direction:column}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px;pointer-events:none;z-index:-1}
+@media(prefers-color-scheme:dark){body{--fg:#f4f7ff;--muted:#bac9e0;--accent:#9dc8ff;--line:#a3bde03b;--glass:#182438ed;--sky:#113454;--lav:#252248;--base:#101827;--grid:#88acff0c}}
+header,footer{width:min(1080px,94%);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:24px 10px;font-size:14px;color:var(--muted)}
+header strong{display:flex;align-items:center;gap:10px;color:var(--fg);font-size:18px}
+main{flex:1;display:grid;place-items:center;padding:24px 16px}
+article{width:min(100%,528px);background:var(--glass);border:1px solid var(--line);box-shadow:inset 0 1px 1px #fff5,0 18px 64px #18336112;border-radius:32px;text-align:center;padding:42px 36px 26px}
+img{vertical-align:middle}.mark{filter:drop-shadow(0 9px 16px #2563eb29)}
+h1{font-size:clamp(26px,4vw,34px);letter-spacing:-1px;margin:20px 0 8px;line-height:1.28}
+p{margin:0 auto;color:var(--muted);max-width:390px;text-wrap:pretty}
+a{color:var(--accent);text-decoration:none;font-weight:700}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #589dff;outline-offset:4px}
+.primary,.download{display:flex;justify-content:center;align-items:center;gap:10px;border-radius:40px;transition:background .16s,scale .16s}
+.primary{margin:25px auto 0;background:#225de6;color:white;width:fit-content;padding:14px 34px;box-shadow:0 4px 14px #215de528}
+.primary:hover{background:#174bc3;text-decoration:none}.primary:active,.download:active{scale:.97}
+small{display:block;color:var(--muted);margin:13px auto 0;font-size:13px}
+section{border-top:1px solid var(--line);margin-top:26px;padding-top:22px}
+section p{font-size:14px;font-weight:700;color:var(--fg)}
+nav{display:flex;gap:10px;margin:14px auto 0}.download{flex:1;padding:11px 6px;border:1px solid var(--line);font-size:14px}.download:hover{background:#529cff18;text-decoration:none}
+svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+[hidden]{display:none!important}
+@media(max-width:510px){article{padding:30px 17px 22px}footer,header{font-size:12px}main{padding:12px}nav{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><strong><img alt="" src="./AlienBoard.ico" width="30" height="30">AlienBoard</strong>Alien Academy</header>
+<main><article>
+<img class="mark" src="./AlienBoard.ico" width="86" height="86" alt="">
+<h1 id="title">Mở AlienBoard</h1>
+<p id="message" aria-live="polite">Nếu trình duyệt hỏi, hãy chọn <b>Mở AlienBoard</b> để tiếp tục trên máy tính.</p>
+<a href="alienboard://open" class="primary" id="open">Mở AlienBoard <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+<small id="hint">Dành cho Windows từ phiên bản AlienBoard 1.0.3.</small>
+<section>
+<p id="question">Chưa cài hoặc không thấy ứng dụng mở?</p>
+<nav aria-label="Tải ứng dụng">
+<a class="download" id="win" href="https://github.com/hiepsimauhong/AlienBoard/releases/latest/download/AlienBoard-Setup.exe"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Tải cho Windows</a>
+<a class="download" id="mac" href="https://github.com/hiepsimauhong/AlienBoard/releases/latest/download/AlienBoard-macOS.zip"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Tải cho macOS</a>
+</nav>
+<small id="note">Sau khi cài đặt, quay lại trang này và chọn Mở AlienBoard.</small>
+</section>
+</article></main>
+<footer><span>Bảng được lưu trên máy bạn</span><a href="https://github.com/hiepsimauhong/AlienBoard#readme">Hướng dẫn sử dụng ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+const platform=navigator.userAgentData?.platform||navigator.platform||"";
+const windows=/^Win/i.test(platform);
+const mac=/^Mac/i.test(platform)&&navigator.maxTouchPoints<2;
+if(windows){
+  const launch=()=>{if(document.visibilityState==="visible"&&window.self===window.top){
+    document.removeEventListener("visibilitychange",launch);
+    try{location.assign("alienboard://open")}catch{}
+  }};
+  if(document.hidden)document.addEventListener("visibilitychange",launch);else launch();
+  el("open").onclick=()=>{el("hint").textContent="Nếu chưa thấy hộp thoại, hãy cài hoặc cập nhật AlienBoard bên dưới."};
+}else{
+  el("open").hidden=true;el("hint").hidden=true;
+  el("title").textContent=mac?"AlienBoard cho macOS":"Tải AlienBoard";
+  el("message").textContent=mac?"Đã tải về? Mở AlienBoard.html trong Finder bằng Google Chrome để dùng bảng ngoại tuyến.":"Viết, vẽ và ghi chú toán học ngoại tuyến trên máy tính.";
+  el("question").textContent="Chọn phiên bản cho máy tính của bạn";
+  el("note").textContent="Trên Mac, giải nén tệp ZIP rồi mở AlienBoard.html bằng Chrome.";
+  if(mac)el("mac").parentElement.prepend(el("mac"));
+}
+</script>
+</body></html>
