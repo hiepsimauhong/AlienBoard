@@ -20,13 +20,13 @@ Bảng vẽ cho Windows và macOS của Alien Academy. Viết tay, nhập công 
 
 1. Tải tệp **AlienBoard-Setup.exe**. Các tệp ZIP và TAR do GitHub tạo chỉ chứa tài liệu của kho này.
 2. Mở bộ cài và chọn **Cài đặt**. Ứng dụng đã bao gồm môi trường chạy cần thiết.
-3. Chọn **Hoàn tất**. Lần sau, mở **AlienBoard** trên màn hình nền hoặc trong trình đơn Bắt đầu.
+3. Chọn **Mở AlienBoard**. Lần sau, mở **AlienBoard** trên màn hình nền hoặc trong trình đơn Bắt đầu.
 
 Bộ cài chưa có chữ ký số. Nếu Windows hiển thị cảnh báo, hãy kiểm tra nguồn tải và đối chiếu SHA-256 với thông tin trên trang phát hành.
 
 ## Cập nhật
 
-**Windows** · Nếu đang dùng bản 1.0.1, hãy đóng AlienBoard và chạy bộ cài mới nhất một lần. Từ bản 1.0.2, AlienBoard tự kiểm tra khi mở và có kết nối mạng. Chọn **Cập nhật ngay** để ứng dụng lưu bảng, tải bộ cài, xác minh và mở lại. Bạn có thể chọn **Để sau** hoặc vào **Cài đặt → Kiểm tra cập nhật**. Hãy đóng các cửa sổ AlienBoard khác trước khi cập nhật. Không cần tải tệp AlienBoard-update.json.
+**Windows** · Nếu đang dùng bản 1.0.1, hãy đóng AlienBoard và chạy bộ cài mới nhất một lần. Từ bản 1.0.2, AlienBoard tự kiểm tra khi mở và có kết nối mạng. Chọn **Cập nhật ngay** để ứng dụng lưu bảng, tải bộ cài, xác minh và mở lại. Bạn có thể chọn **Để sau** hoặc vào **Cài đặt → Kiểm tra cập nhật**. Hãy lưu bảng và đóng các cửa sổ AlienBoard khác trước khi cập nhật. Từ bản 1.0.6, nếu được nhắc đóng cửa sổ khác, bạn có thể chọn **Thử lại** sau khi đóng. Không cần tải tệp AlienBoard-update.json.
 
 **macOS** · Hãy xuất bản sao lưu trước khi thay tệp HTML. Từ bản 1.0.5, khi có mạng, ứng dụng tự kiểm tra phiên bản trên GitHub. Bạn cũng có thể chọn **Cài đặt → Kiểm tra cập nhật**. Tải và giải nén gói ZIP, đóng bản cũ, thay AlienBoard.html tại đúng vị trí cũ rồi chọn lại thư mục lưu bảng. Trình duyệt không tự ghi đè tệp.
 
