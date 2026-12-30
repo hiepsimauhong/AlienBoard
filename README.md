@@ -26,9 +26,9 @@ Bộ cài chưa có chữ ký số. Nếu Windows hiển thị cảnh báo, hãy
 
 ## Cập nhật
 
-**Windows** · Từ bản 1.0.1, hãy tải và chạy bộ cài 1.0.2 một lần. Từ bản 1.0.2, AlienBoard tự kiểm tra khi mở và có kết nối mạng. Chọn **Cập nhật ngay** để ứng dụng lưu bảng, tải bộ cài, xác minh và mở lại. Bạn có thể chọn **Để sau** hoặc vào **Cài đặt → Kiểm tra cập nhật**. Hãy đóng các cửa sổ AlienBoard khác trước khi cập nhật. Không cần tải tệp AlienBoard-update.json.
+**Windows** · Nếu đang dùng bản 1.0.1, hãy đóng AlienBoard và chạy bộ cài mới nhất một lần. Từ bản 1.0.2, AlienBoard tự kiểm tra khi mở và có kết nối mạng. Chọn **Cập nhật ngay** để ứng dụng lưu bảng, tải bộ cài, xác minh và mở lại. Bạn có thể chọn **Để sau** hoặc vào **Cài đặt → Kiểm tra cập nhật**. Hãy đóng các cửa sổ AlienBoard khác trước khi cập nhật. Không cần tải tệp AlienBoard-update.json.
 
-**macOS** · Hãy xuất bản sao lưu trước khi thay tệp HTML. Bản Mac cập nhật thủ công qua liên kết tải phía trên.
+**macOS** · Hãy xuất bản sao lưu trước khi thay tệp HTML. Từ bản 1.0.5, khi có mạng, ứng dụng tự kiểm tra phiên bản trên GitHub. Bạn cũng có thể chọn **Cài đặt → Kiểm tra cập nhật**. Tải và giải nén gói ZIP, đóng bản cũ, thay AlienBoard.html tại đúng vị trí cũ rồi chọn lại thư mục lưu bảng. Trình duyệt không tự ghi đè tệp.
 
 ## Sử dụng
 
@@ -36,7 +36,9 @@ Bộ cài chưa có chữ ký số. Nếu Windows hiển thị cảnh báo, hãy
 - Dùng **Ctrl + Z** để hoàn tác và **Ctrl + Y** để làm lại.
 - Trong ô văn bản, nhập công thức như `$x^2 + y^2$` để hiển thị biểu thức toán học.
 
-## Dữ liệu cá nhân
+## Sao lưu và dữ liệu cá nhân
+
+Trong bảng, mở **Cài đặt → Xuất bản sao lưu**. Bạn có thể nhập lại tệp ở trang chủ. Giới hạn cho một bảng là 32 MiB. Nếu bảng quá lớn, hãy chia nhỏ trước khi xuất. Tính năng kiểm tra cập nhật kết nối đến GitHub và không gửi nội dung bảng.
 
 Trên Windows, các bảng được lưu trên máy trong `%LOCALAPPDATA%\AlienBoard\boards`. Dán đường dẫn này vào thanh địa chỉ của trình quản lý tệp để sao lưu. Gỡ ứng dụng vẫn giữ lại thư mục bảng.
 
